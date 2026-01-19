@@ -1,0 +1,11 @@
+embedding_model: all-MiniLM-L6-v2
+
+chunking:
+  max_chars: 1000
+  sentence_overlap: 1
+
+retrieval:
+  top_k: 5
+
+vector_store:
+  index_type: flat
